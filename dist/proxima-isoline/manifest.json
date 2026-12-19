@@ -1,0 +1,371 @@
+{
+  "accents": [
+    "sage",
+    "glacier",
+    "lavender",
+    "amber",
+    "rose"
+  ],
+  "files": {
+    "highlight-amber.png": {
+      "height": 40,
+      "kind": "image",
+      "logical_height": 40,
+      "logical_width": 40,
+      "scale": 1,
+      "sha256": "65ec9cd0b2ae51e9e91de4acfd5369a8f7f525ba12cfa540e007ebfc85032f86",
+      "width": 40
+    },
+    "highlight-amber@2x.png": {
+      "height": 80,
+      "kind": "image",
+      "logical_height": 40,
+      "logical_width": 40,
+      "scale": 2,
+      "sha256": "351577b0751a5a8bf488e68698c7d0f19719546a08880534d42a716b13b18677",
+      "width": 80
+    },
+    "highlight-glacier.png": {
+      "height": 40,
+      "kind": "image",
+      "logical_height": 40,
+      "logical_width": 40,
+      "scale": 1,
+      "sha256": "78c25b1a318e44b912ce5b8773a2d8e1672f6b946a16a2935c33a25d1e261fe3",
+      "width": 40
+    },
+    "highlight-glacier@2x.png": {
+      "height": 80,
+      "kind": "image",
+      "logical_height": 40,
+      "logical_width": 40,
+      "scale": 2,
+      "sha256": "12a0d01702bb211e2ab413c4aee28247efd843711fcd620f80fb9136c4845ec7",
+      "width": 80
+    },
+    "highlight-lavender.png": {
+      "height": 40,
+      "kind": "image",
+      "logical_height": 40,
+      "logical_width": 40,
+      "scale": 1,
+      "sha256": "bd89f8d8a7fcdec96563223efc5e8fb64cfb1f846dad6c5f7ad8fe9e3a0cc235",
+      "width": 40
+    },
+    "highlight-lavender@2x.png": {
+      "height": 80,
+      "kind": "image",
+      "logical_height": 40,
+      "logical_width": 40,
+      "scale": 2,
+      "sha256": "c42ee03078bc0223c35c44fb3cb842d74c10b9a678871da6edcf9ba5ab377431",
+      "width": 80
+    },
+    "highlight-rose.png": {
+      "height": 40,
+      "kind": "image",
+      "logical_height": 40,
+      "logical_width": 40,
+      "scale": 1,
+      "sha256": "7f35131bdd10ac51a3f3cfebc2a87a9440626992e30c436419ca3b3f9179c3bb",
+      "width": 40
+    },
+    "highlight-rose@2x.png": {
+      "height": 80,
+      "kind": "image",
+      "logical_height": 40,
+      "logical_width": 40,
+      "scale": 2,
+      "sha256": "a19060d1d028dde465587d5e93a5a34cce12efa17b2cdb369807715c1dbd8f54",
+      "width": 80
+    },
+    "highlight-sage.png": {
+      "height": 40,
+      "kind": "image",
+      "logical_height": 40,
+      "logical_width": 40,
+      "scale": 1,
+      "sha256": "6b5ad31f2a8dda593a94c69e2869c4a171f6e95bf60d6d4a37e82520a7c9e8b6",
+      "width": 40
+    },
+    "highlight-sage@2x.png": {
+      "height": 80,
+      "kind": "image",
+      "logical_height": 40,
+      "logical_width": 40,
+      "scale": 2,
+      "sha256": "1c6f38b2b67bcac7f9e106a44955b8def400d8ff3300c709c0a656ba4d192ccc",
+      "width": 80
+    },
+    "menu-arrow.png": {
+      "height": 12,
+      "kind": "image",
+      "logical_height": 12,
+      "logical_width": 8,
+      "scale": 1,
+      "sha256": "65b89d84991d65f36bd862cc1e7b41f7740c752debe6602526fbebc6300d5c8b",
+      "width": 8
+    },
+    "menu-arrow@2x.png": {
+      "height": 24,
+      "kind": "image",
+      "logical_height": 12,
+      "logical_width": 8,
+      "scale": 2,
+      "sha256": "179216f2bdb15590a454d5d75dac63ef8475415bafd326457625b3951f73d962",
+      "width": 16
+    },
+    "menu-check.png": {
+      "height": 12,
+      "kind": "image",
+      "logical_height": 12,
+      "logical_width": 12,
+      "scale": 1,
+      "sha256": "a7d902985d1b52d7ef25a1ddeb0efb92f0ab00b80e1f52ec40af189c8b1b00b2",
+      "width": 12
+    },
+    "menu-check@2x.png": {
+      "height": 24,
+      "kind": "image",
+      "logical_height": 12,
+      "logical_width": 12,
+      "scale": 2,
+      "sha256": "3d8b2907a062e9608c5bdf4e675a5de15966ef7957af0565d332705e4b90ac6e",
+      "width": 24
+    },
+    "next-amber.png": {
+      "height": 18,
+      "kind": "image",
+      "logical_height": 18,
+      "logical_width": 14,
+      "scale": 1,
+      "sha256": "42cdfe5a01f35509f3d8ff2fbe6a3ac33efe0af518e55f6dffae74f91d679183",
+      "width": 14
+    },
+    "next-amber@2x.png": {
+      "height": 36,
+      "kind": "image",
+      "logical_height": 18,
+      "logical_width": 14,
+      "scale": 2,
+      "sha256": "2f564113cc324c062dbc1546711da89d30b4e1d59843bd39bcbc894c5a285f54",
+      "width": 28
+    },
+    "next-glacier.png": {
+      "height": 18,
+      "kind": "image",
+      "logical_height": 18,
+      "logical_width": 14,
+      "scale": 1,
+      "sha256": "d60aaa95f958b89e675815cd6856c68dda104645043fb358430870c6678a9a60",
+      "width": 14
+    },
+    "next-glacier@2x.png": {
+      "height": 36,
+      "kind": "image",
+      "logical_height": 18,
+      "logical_width": 14,
+      "scale": 2,
+      "sha256": "6f4211f54c4510ff1585db646c23298a08083b4a037bb1e5ff400f09c69f4ee1",
+      "width": 28
+    },
+    "next-lavender.png": {
+      "height": 18,
+      "kind": "image",
+      "logical_height": 18,
+      "logical_width": 14,
+      "scale": 1,
+      "sha256": "99c2d7110577ba4bcc17523e67f3216ff65e5585214238fe48c14bcb220b7656",
+      "width": 14
+    },
+    "next-lavender@2x.png": {
+      "height": 36,
+      "kind": "image",
+      "logical_height": 18,
+      "logical_width": 14,
+      "scale": 2,
+      "sha256": "ae002a110846a16cace531cb33abc3c4af570782e3286219adce13747b922a71",
+      "width": 28
+    },
+    "next-rose.png": {
+      "height": 18,
+      "kind": "image",
+      "logical_height": 18,
+      "logical_width": 14,
+      "scale": 1,
+      "sha256": "9f45c7352df5f02689ab95cd7d3ccd641103499285bcf8e49d70ae4e7781a134",
+      "width": 14
+    },
+    "next-rose@2x.png": {
+      "height": 36,
+      "kind": "image",
+      "logical_height": 18,
+      "logical_width": 14,
+      "scale": 2,
+      "sha256": "e99a1733699d24ee0fe8b3843bd08144f553a7f8d7e14baf28d2c67c8671421e",
+      "width": 28
+    },
+    "next-sage.png": {
+      "height": 18,
+      "kind": "image",
+      "logical_height": 18,
+      "logical_width": 14,
+      "scale": 1,
+      "sha256": "77a69dcc9496dd9c161d17edba40f0ecc316bfbb80106cda6edfb5f36e02c7b2",
+      "width": 14
+    },
+    "next-sage@2x.png": {
+      "height": 36,
+      "kind": "image",
+      "logical_height": 18,
+      "logical_width": 14,
+      "scale": 2,
+      "sha256": "a08b0401026b4c1dd71a5a419a668aacdc31df168b013fde712a39fcdd69ed0f",
+      "width": 28
+    },
+    "panel.png": {
+      "height": 64,
+      "kind": "image",
+      "logical_height": 64,
+      "logical_width": 64,
+      "scale": 1,
+      "sha256": "ed8956e04fe27764eba4c4eebb72e6fce0128c9e3c12805a5a5dc9a78cf2fae1",
+      "width": 64
+    },
+    "panel@2x.png": {
+      "height": 128,
+      "kind": "image",
+      "logical_height": 64,
+      "logical_width": 64,
+      "scale": 2,
+      "sha256": "e97e5fce3e4e91895743935e219d17d8e8f142e920c59cf1d34d85671c3e9494",
+      "width": 128
+    },
+    "prev-amber.png": {
+      "height": 18,
+      "kind": "image",
+      "logical_height": 18,
+      "logical_width": 14,
+      "scale": 1,
+      "sha256": "1eb53e0844a1451c5beffc088350e39777c071fce5ac91e37a377d79bb6b87c8",
+      "width": 14
+    },
+    "prev-amber@2x.png": {
+      "height": 36,
+      "kind": "image",
+      "logical_height": 18,
+      "logical_width": 14,
+      "scale": 2,
+      "sha256": "cc16c6c946684bec4d107b25603b49fb6fbf4bdb4223e5091ed6f070434e19b3",
+      "width": 28
+    },
+    "prev-glacier.png": {
+      "height": 18,
+      "kind": "image",
+      "logical_height": 18,
+      "logical_width": 14,
+      "scale": 1,
+      "sha256": "8ce33de9ff0b7b9464d05cc862e11b533659d1e9eda618e1fe1a9cb529fdf6f1",
+      "width": 14
+    },
+    "prev-glacier@2x.png": {
+      "height": 36,
+      "kind": "image",
+      "logical_height": 18,
+      "logical_width": 14,
+      "scale": 2,
+      "sha256": "f56ef60fd5bc76685091ab61124081573f090ed5b5f6eaa6634d6cc3e556d199",
+      "width": 28
+    },
+    "prev-lavender.png": {
+      "height": 18,
+      "kind": "image",
+      "logical_height": 18,
+      "logical_width": 14,
+      "scale": 1,
+      "sha256": "d29142c23fd50a225405def78f4a3ecfc62860514092edf6cc03ad83d2262e67",
+      "width": 14
+    },
+    "prev-lavender@2x.png": {
+      "height": 36,
+      "kind": "image",
+      "logical_height": 18,
+      "logical_width": 14,
+      "scale": 2,
+      "sha256": "08931289436dd1d93b6702e340e719c216bf7f50f942bfddcd5e6275bd7aebc1",
+      "width": 28
+    },
+    "prev-rose.png": {
+      "height": 18,
+      "kind": "image",
+      "logical_height": 18,
+      "logical_width": 14,
+      "scale": 1,
+      "sha256": "2e4fb528ac81d2d14d5c8875232a47af7d9dd31cd9e1ae73edc56a1f759ae4ec",
+      "width": 14
+    },
+    "prev-rose@2x.png": {
+      "height": 36,
+      "kind": "image",
+      "logical_height": 18,
+      "logical_width": 14,
+      "scale": 2,
+      "sha256": "5bcccbc9b1dc6128950165618cd6631d56bc5f8121d8195ec7907923372e0c02",
+      "width": 28
+    },
+    "prev-sage.png": {
+      "height": 18,
+      "kind": "image",
+      "logical_height": 18,
+      "logical_width": 14,
+      "scale": 1,
+      "sha256": "61f21a4f608baaea465281ae729ce7b6c99ae6085d5071d64a4230c0450836fe",
+      "width": 14
+    },
+    "prev-sage@2x.png": {
+      "height": 36,
+      "kind": "image",
+      "logical_height": 18,
+      "logical_width": 14,
+      "scale": 2,
+      "sha256": "c68fb210fbdeb847b6ae5c33c1202ca28b40a11b90a3e8193588ecc9c3581871",
+      "width": 28
+    },
+    "theme.conf": {
+      "kind": "config",
+      "sha256": "734f7194b2cb77d26607c696c9177ff41ad83d696403ac0f6e996158dab0f120"
+    },
+    "variants/theme-amber.conf": {
+      "kind": "config",
+      "sha256": "2bb8ad507be031f5e37a5409594cc3fabef98df59a1b4355691c3ede846991d4"
+    },
+    "variants/theme-glacier.conf": {
+      "kind": "config",
+      "sha256": "ce8998dd4d6e35d8dcf67a7c884685f89fc3add70a234febb8652dba323d9f68"
+    },
+    "variants/theme-lavender.conf": {
+      "kind": "config",
+      "sha256": "f69f1c5f057edf5a8d95b0a3a9447e64270b6c771530fddb1fb7fa976d4dabd5"
+    },
+    "variants/theme-rose.conf": {
+      "kind": "config",
+      "sha256": "eb56d138580fe4a544929701874be8983e6fdb03f9a4f544db5ae2ef3fb528db"
+    },
+    "variants/theme-sage.conf": {
+      "kind": "config",
+      "sha256": "734f7194b2cb77d26607c696c9177ff41ad83d696403ac0f6e996158dab0f120"
+    }
+  },
+  "generator": "proxima-fcitx5-theme",
+  "interval_seconds": 60,
+  "order": [
+    "sage",
+    "glacier",
+    "lavender",
+    "amber",
+    "rose"
+  ],
+  "palette_sha256": "b7dc5dd46880df3f87c569c9ac0d5cb856022e6ca0f0e83aea5b5d39be15b2c6",
+  "schema": 1,
+  "theme_id": "proxima-isoline"
+}

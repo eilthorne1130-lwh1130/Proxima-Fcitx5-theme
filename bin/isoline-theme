@@ -1,0 +1,10 @@
+#!/bin/sh
+# Managed by Proxima-Fcitx5-theme
+set -eu
+
+SELF=$(readlink -f "$0")
+ROOT=$(CDPATH= cd -- "$(dirname -- "$SELF")/.." && pwd)
+PYTHONPATH="$ROOT/src${PYTHONPATH:+:$PYTHONPATH}"
+export PYTHONPATH
+
+exec python3 -m isoline_theme.cli "$@"

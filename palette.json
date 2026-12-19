@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "theme": {
+    "id": "proxima-isoline",
+    "name": "Proxima Isoline",
+    "name_zh": "Proxima 等高线",
+    "author": "Proxima-Fcitx5-theme",
+    "description": "Graphite topographic instrument theme for Fcitx5 Classic UI",
+    "description_zh": "Proxima-Fcitx5-theme：石墨、等高线与精密仪器风格的 Fcitx5 主题",
+    "version": 1
+  },
+  "colors": {
+    "panel": "#202A30",
+    "deep": "#151D23",
+    "border": "#354943",
+    "preedit_text": "#AFC2B8",
+    "candidate_text": "#D1DCD5",
+    "label_text": "#82958C",
+    "aux_text": "#849B91",
+    "selected_text": "#151D23",
+    "selected_label_text": "#19252B",
+    "selected_aux_text": "#26363A",
+    "panel_rim": "#3A4C52",
+    "highlight_rim_light": "#FFFFFF",
+    "highlight_rim_dark": "#151D23"
+  },
+  "accents": [
+    {
+      "id": "sage",
+      "name": "苔绿",
+      "en": "Sage",
+      "hex": "#8ABFA3"
+    },
+    {
+      "id": "glacier",
+      "name": "冰蓝",
+      "en": "Glacier",
+      "hex": "#83B8D5"
+    },
+    {
+      "id": "lavender",
+      "name": "薰衣草紫",
+      "en": "Lavender",
+      "hex": "#C5A1D9"
+    },
+    {
+      "id": "amber",
+      "name": "琥珀",
+      "en": "Amber",
+      "hex": "#D9AA79"
+    },
+    {
+      "id": "rose",
+      "name": "玫瑰",
+      "en": "Rose",
+      "hex": "#D58F99"
+    }
+  ],
+  "rotation": {
+    "interval_seconds": 60,
+    "order": [
+      "sage",
+      "glacier",
+      "lavender",
+      "amber",
+      "rose"
+    ]
+  },
+  "geometry": {
+    "panel_radius": 8,
+    "highlight_radius": 5,
+    "small_radius": 2,
+    "panel_border_width": 1,
+    "panel_slice": 12,
+    "highlight_slice": 5,
+    "panel_canvas": [
+      64,
+      64
+    ],
+    "highlight_canvas": [
+      40,
+      40
+    ],
+    "page_button_canvas": [
+      14,
+      18
+    ],
+    "menu_icon_canvas": [
+      12,
+      12
+    ],
+    "menu_arrow_canvas": [
+      8,
+      12
+    ],
+    "content_margin_h": 6,
+    "content_margin_v": 3,
+    "text_margin_h": 4,
+    "text_margin_v": 3,
+    "highlight_margin": 5,
+    "highlight_click_margin": 2,
+    "menu_content_margin": 8,
+    "menu_text_margin_h": 10,
+    "menu_text_margin_v": 6,
+    "label_text_size_factor": 88,
+    "comment_text_size_factor": 75
+  },
+  "contrast_min": {
+    "candidate_text": 7.0,
+    "label_text": 4.5,
+    "aux_text": 4.5,
+    "preedit_text": 7.0,
+    "selected_text": 6.5,
+    "selected_label_text": 6.0,
+    "selected_aux_text": 4.5
+  }
+}
